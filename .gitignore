@@ -1,0 +1,20 @@
+
+# Android Studio
+*.iml
+.idea/
+.gradle/
+
+# Local configuration
+local.properties
+
+# Build files
+build/
+**/build/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Generated files
+.DS_Store
+captures/
