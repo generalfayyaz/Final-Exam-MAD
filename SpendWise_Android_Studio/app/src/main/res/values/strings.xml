@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_format">$%1$s</string>
+
+    <string-array name="expense_categories">
+        <item>Food</item>
+        <item>Transportation</item>
+        <item>Shopping</item>
+        <item>Education</item>
+        <item>Entertainment</item>
+        <item>Health</item>
+        <item>Others</item>
+    </string-array>
+
+    <!-- Add / edit expense -->
+    <string name="add_expense">Add Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="expense_title_label">Expense Title</string>
+    <string name="expense_title_hint">e.g. Lunch, Uber, Groceries</string>
+    <string name="amount_label">Amount</string>
+    <string name="category_label">Category</string>
+    <string name="date_label">Date</string>
+    <string name="description_label">Description (Optional)</string>
+    <string name="description_hint">Add a note…</string>
+    <string name="error_title_required">Please enter a title</string>
+    <string name="error_amount_invalid">Enter an amount greater than 0</string>
+    <string name="error_date_required">Please choose a date</string>
+    <string name="error_category_required">Please choose a category</string>
+    <string name="expense_saved">Expense saved</string>
+    <string name="expense_save_failed">Could not save the expense</string>
+    <string name="database_not_connected">Database not connected yet (waiting for Person 3\'s integration)</string>
+
+    <!-- History -->
+    <string name="transaction_history">Transaction History</string>
+    <string name="empty_state_title">No expenses yet</string>
+    <string name="empty_state_body">Tap Add Expense on the dashboard to record your first one.</string>
+    <string name="delete_expense_title">Delete expense?</string>
+    <string name="delete_expense_message">\"%1$s\" will be removed permanently.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="expense_delete_failed">Could not delete the expense</string>
+
+    <!-- Budget -->
+    <string name="budget">Budget</string>
+    <string name="monthly_budget">Monthly Budget</string>
+    <string name="save_budget">Save Budget</string>
+    <string name="this_month">This month</string>
+    <string name="error_budget_invalid">Enter a valid budget amount</string>
+    <string name="budget_saved">Budget saved</string>
+    <string name="budget_save_failed">Could not save the budget</string>
+    <string name="spent_format">Spent: %1$s</string>
+    <string name="remaining_format">Remaining: %1$s</string>
+    <string name="over_by_format">Over budget by %1$s</string>
+    <string name="percent_used">%1$d%% used</string>
+    <string name="set_budget_hint">Set a monthly budget to track your progress.</string>
+    <string name="over_budget">You have gone over your monthly budget.</string>
+
+    <!-- Dashboard cards -->
+    <string name="monthly_expense">Monthly Expense</string>
+    <string name="remaining_budget">Remaining</string>
+    <string name="logout">Logout</string>
+    <string name="back">Back</string>
+</resources>
