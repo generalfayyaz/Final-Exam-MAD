@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sw_primary">#16A36A</color>
+    <color name="sw_background">#F5F7FA</color>
+    <color name="sw_card">#FFFFFF</color>
+    <color name="sw_text_primary">#172B4D</color>
+    <color name="sw_text_secondary">#7A869A</color>
+    <color name="sw_border">#DFE3EA</color>
+    <color name="sw_danger">#D64545</color>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SpendWise" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/sw_primary</item>
+        <item name="colorPrimaryDark">@color/sw_primary</item>
+        <item name="colorAccent">@color/sw_primary</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/sw_background</item>
+        <item name="android:navigationBarColor">@color/sw_background</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
