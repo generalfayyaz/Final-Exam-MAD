@@ -36,49 +36,7 @@
             android:textColor="#7A869A"
             android:textSize="14sp"/>
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="150dp"
-            android:layout_marginTop="28dp"
-            android:background="#16A36A"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:padding="20dp">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Monthly Expenses"
-                android:textColor="#FFFFFF"
-                android:textSize="16sp"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="Rp 0"
-                android:textColor="#FFFFFF"
-                android:textSize="32sp"
-                android:textStyle="bold"/>
-
-        </LinearLayout>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:text="Your finances, under control."
-            android:textColor="#172B4D"
-            android:textSize="18sp"
-            android:textStyle="bold"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="Start adding your expenses to understand your spending habits."
-            android:textColor="#7A869A"
-            android:textSize="14sp"/>
+        <include layout="@layout/include_dashboard_cards" />
 
         <Button
             android:id="@+id/btnLogout"
