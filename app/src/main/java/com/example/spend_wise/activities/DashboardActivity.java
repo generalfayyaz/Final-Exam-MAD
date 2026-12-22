@@ -9,6 +9,7 @@ import android.widget.TextView;
 
 import com.example.spend_wise.R;
 import com.example.spend_wise.utils.SessionManager;
+import com.example.spend_wise.utils.DashboardUi;
 
 public class DashboardActivity extends Activity {
 
@@ -31,10 +32,22 @@ public class DashboardActivity extends Activity {
 
         tvWelcome.setText("Welcome, " + sessionManager.getName() + "!");
 
-        btnLogout.setOnClickListener(v -> {
+        DashboardUi.bind(this, () -> {
             sessionManager.logout();
             openLogin();
         });
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (sessionManager != null && sessionManager.isLoggedIn()
+                && findViewById(R.id.tvMonthlyExpense) != null) {
+            DashboardUi.bind(this, () -> {
+                sessionManager.logout();
+                openLogin();
+            });
+        }
     }
 
     private void openLogin() {

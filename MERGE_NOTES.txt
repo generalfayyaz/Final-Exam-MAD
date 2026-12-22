@@ -1,0 +1,9 @@
+SpendWise combined project
+
+This folder keeps the original root Android Studio project and adds the expense-management screens from SpendWise_Android_Studio.
+
+Added screens: Add Expense, Budget, Transaction History. Added adapter, repository classes, layouts, drawables, and required strings/colors. The existing Login/Register flow and root project structure were retained. The authenticated Dashboard now displays the added expense-management cards.
+
+Important limitation: the added expense screens currently use their own DatabaseExpenseRepository database (spend_wise.db) and SharedPreferences budget storage. They have NOT been migrated to the original user-linked DatabaseHelper database. Therefore expenses are not yet isolated per logged-in user and the two data stores remain separate. This was intentionally left unchanged to avoid a major database rewrite.
+
+Open this folder (the one containing settings.gradle.kts) in Android Studio and sync Gradle. Build/run verification was not performed in this packaging step.

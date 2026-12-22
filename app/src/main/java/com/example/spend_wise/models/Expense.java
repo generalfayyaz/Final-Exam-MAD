@@ -14,6 +14,19 @@ public class Expense {
     public Expense() {
     }
 
+    // Compatibility constructor used by the added expense-management screens.
+    public Expense(long id, String title, double amount, String category, String date, String description) {
+        this.expenseId = (int) id;
+        this.title = title;
+        this.amount = amount;
+        this.category = category;
+        this.date = date;
+        this.description = description;
+    }
+
+    public int getId() { return expenseId; }
+    public void setId(long id) { this.expenseId = (int) id; }
+
     public Expense(
             int expenseId,
             int userId,
